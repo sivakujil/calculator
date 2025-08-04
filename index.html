@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator page</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="/home/uki/Desktop/javascript learning/calculator/style.css">
+</head>
+
+<body>
+    <h2> Calculator</h2>
+    <div class="main">
+        <div class="Num1"><br>
+            <label for="number">Enter first number</label> <br>
+            <input type="number" id="num1" number ="Enter your first number"><br>
+        </div>
+        <div class="Num2"><br>
+            <label for="number">Enter second number</label> <br>
+            <input type="number" id="num2" number ="Enter your second number"><br>
+        </div>
+    </div>
+    <br>
+    <br> <button onclick="calculate(multiplication)">multiplication</button> <br> <br>
+    <button onclick="calculate(divide)">divide</button><br><br>
+    <button onclick="calculate(add)"> add</button><br><br>
+    <button onclick="calculate(subtraction)">subtraction</button><br><br>
+    <h3 id="result">Result</h3>
+    <script src="./index.js">
+    </script>
+</body>
+
+</html>
